@@ -1,0 +1,53 @@
+{
+  "_note": "Labels for ΤΕΕ-ΚΕΝΑΚ XML columns/parameters, inferred 04/11/2026 from the values of the 4M example project (SENARIO_XRHSH_1.xml). Only evident meanings are listed; confidence 0..1. Columns not listed stay c<N>. Raise a confidence only after checking against the ΤΕΕ-ΚΕΝΑΚ software or the 4M report («Έκθεση δεδομένων (Εκτυπωτικό ΤΕΕ)»).",
+  "tables": {
+    "opaque": {
+      "1": {"label_el": "Είδος επιφάνειας (Τοίχος/Δάπεδο/Οροφή…)", "confidence": 0.9},
+      "2": {"label_el": "Κωδικός δομικού στοιχείου (Τ2, Δ2 …)", "confidence": 0.85},
+      "3": {"label_el": "Προσανατολισμός γ (°)", "confidence": 0.8},
+      "4": {"label_el": "Κλίση β (°)", "confidence": 0.8},
+      "5": {"label_el": "Εμβαδόν (m²)", "confidence": 0.85},
+      "6": {"label_el": "U (W/m²K)", "confidence": 0.85},
+      "8": {"label_el": "Συντελεστής απορρόφησης α", "confidence": 0.6},
+      "9": {"label_el": "Συντελεστής εκπομπής ε", "confidence": 0.6}
+    },
+    "transparent": {
+      "1": {"label_el": "Είδος ανοίγματος", "confidence": 0.9},
+      "2": {"label_el": "Κωδικός ανοίγματος (Α3 …)", "confidence": 0.85},
+      "3": {"label_el": "Προσανατολισμός γ (°)", "confidence": 0.8},
+      "4": {"label_el": "Κλίση β (°)", "confidence": 0.8},
+      "5": {"label_el": "Εμβαδόν (m²)", "confidence": 0.85}
+    },
+    "ground": {
+      "1": {"label_el": "Είδος επιφάνειας", "confidence": 0.9},
+      "2": {"label_el": "Κωδικός δομικού στοιχείου", "confidence": 0.85},
+      "3": {"label_el": "Εμβαδόν (m²)", "confidence": 0.7},
+      "4": {"label_el": "U (W/m²K)", "confidence": 0.7}
+    },
+    "opaque_tb": {
+      "1": {"label_el": "Περιγραφή θερμογέφυρας", "confidence": 0.7}
+    },
+    "production": {
+      "1": {"label_el": "Είδος μονάδας παραγωγής", "confidence": 0.9},
+      "2": {"label_el": "Πηγή ενέργειας / καύσιμο", "confidence": 0.85}
+    },
+    "distribution": {
+      "1": {"label_el": "Είδος δικτύου διανομής", "confidence": 0.9}
+    },
+    "termatic": {
+      "1": {"label_el": "Είδος τερματικών μονάδων", "confidence": 0.9}
+    },
+    "solar_collector": {
+      "1": {"label_el": "Τύπος ηλιακού συλλέκτη", "confidence": 0.9}
+    }
+  },
+  "parameters": {
+    "blg": {
+      "14": {"label_el": "Χρήση κτιρίου", "confidence": 0.8}
+    },
+    "zn": {
+      "1": {"label_el": "Χρήση θερμικής ζώνης", "confidence": 0.85},
+      "3": {"label_el": "Εμβαδόν ζώνης (m²)", "confidence": 0.6}
+    }
+  }
+}

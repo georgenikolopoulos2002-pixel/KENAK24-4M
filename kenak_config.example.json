@@ -1,0 +1,7 @@
+{
+  "kenak_dir": "C:\\4M\\KENAK24",
+  "gcad_dir": "C:\\4M\\GCAD24",
+  "work_dir": "C:\\kenak-ai-work",
+  "projects_roots": ["C:\\4M\\KENAK24\\PROJECTS", "C:\\kenak-ai-work\\projects"],
+  "allowed_roots": ["C:\\kenak-ai-work", "C:\\4M"]
+}
